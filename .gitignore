@@ -1,41 +1,17 @@
+# 1. Ignore everything by default
 *
-!*.*
+
+# 2. Allow all directories so Git can traverse your folder structure
 !*/
 
-# ==========================================
-# Quartus Project .gitignore
-# ==========================================
+# 3. Allow your specific source code files (add any other extensions you use)
+!*.cpp
+!*.h
+!*.hpp
+!*.c
 
-# Ignore compilation databases and incremental compilation folders
-db/
-incremental_db/
-greybox_tmp/
-
-# Ignore compilation output directories (SOF, POF, RPT files)
-output_files/
-_output_files/
-
-# Ignore simulation, timing analysis, and testbench folders
-simulation/
-timing/
-testbench/
-
-# Ignore specific generated report and log files
-*.rpt
-*.summary
-*.smsg
-*.done
-*.jdi
-*.pin
-*.bak
-*.eqn
-*.qarlog
-
-# Ignore GUI state and user-specific layout configurations 
-*.qws
-
-# Ignore Platform Designer / Qsys auto-generated file trees
-# (Keep your original .qsys file, but ignore what it builds)
-*_generation_script*
-*_inst.vhd
-*_inst.v
+# 4. Allow standard project files
+!.gitignore
+!*.md
+!Makefile
+!CMakeLists.txt
